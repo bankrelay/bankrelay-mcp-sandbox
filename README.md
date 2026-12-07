@@ -1,6 +1,8 @@
 # BankRelay Sandbox MCP Server
 
-A clean, zero-dependency, **strictly read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) sandbox server for EEA & Polish business banking — built by **[BankRelay](https://bankrelay.io)**.
+[![BankRelay Sandbox MCP Server on Glama](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox/badges/score.svg)](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)
+
+A clean, zero-dependency, **strictly read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) sandbox server for EEA & Polish business banking — built by **[BankRelay](https://bankrelay.io)** (listed on [Glama MCP Directory](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)).
 
 Test AI finance workflows (account overview, multi-currency balances, PII-minimized transaction inspection, booked-only proforma/invoice reconciliation, and 30-day cashflow & recurring charge analysis) directly inside **Claude Desktop**, **Cursor**, or any MCP-compatible client using realistic synthetic fixtures for **mBank**, **PKO Bank Polski**, **ING**, **Revolut**, and **Wise** — no API keys or bank credentials required.
 
