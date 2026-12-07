@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.bankrelay/bankrelay-sandbox-mcp",
+  "title": "BankRelay Sandbox MCP Server",
+  "description": "Read-only sandbox MCP for EEA & Polish business banking with PII redaction & proforma matching.",
+  "version": "0.1.0",
+  "websiteUrl": "https://bankrelay.io",
+  "repository": {
+    "url": "https://github.com/bankrelay/bankrelay-mcp-sandbox",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@bankrelay/sandbox-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Smithery configuration file for BankRelay Sandbox MCP Server
+# https://smithery.ai/docs/config
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    () => ({
+      command: "node",
+      args: ["src/server.mjs"],
+      env: {}
+    })

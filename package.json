@@ -1,0 +1,51 @@
+{
+  "name": "@bankrelay/sandbox-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.bankrelay/bankrelay-sandbox-mcp",
+  "description": "Read-only sandbox MCP server for EEA & Polish business banking (mBank, PKO Bank Polski, ING, Revolut, Wise) with synthetic fixtures, PII-minimized mode, and booked-only proforma matching.",
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "bankrelay-mcp-sandbox": "./src/server.mjs"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/server.mjs",
+    "test": "node ./test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "banking",
+    "open-banking",
+    "psd2",
+    "ais",
+    "read-only",
+    "finance",
+    "reconciliation",
+    "cashflow",
+    "sandbox",
+    "poland",
+    "eea",
+    "bankrelay"
+  ],
+  "author": "BankRelay (https://bankrelay.io)",
+  "license": "MIT",
+  "homepage": "https://bankrelay.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bankrelay/bankrelay-mcp-sandbox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bankrelay/bankrelay-mcp-sandbox/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {}
+}
