@@ -6,8 +6,9 @@ startCommand:
     type: object
     properties: {}
     additionalProperties: false
+  exampleConfig: {}
   commandFunction: |-
-    () => ({
+    (config) => ({
       command: "node",
       args: ["src/server.mjs"],
       env: {}
