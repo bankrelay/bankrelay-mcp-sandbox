@@ -1,4 +1,6 @@
 # BankRelay Sandbox MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bankrelay-bankrelay-mcp-sandbox-3cf83fd4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bankrelay-bankrelay-mcp-sandbox-3cf83fd4)
+
 
 [![BankRelay Sandbox MCP Server on Glama](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox/badges/score.svg)](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)
 
