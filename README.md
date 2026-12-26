@@ -8,7 +8,7 @@ Test AI finance workflows (account overview, multi-currency balances, PII-minimi
 
 > **This is a test version. It works only with made-up data, and no real bank can be connected today.** The bank names only label made-up accounts. They do not mean any partnership with, or approval by, these banks.
 >
-> Live, read-only bank access is planned. It would run through a licensed partner and only with the user's consent. No partner agreement is signed yet. BankRelay is not licensed or registered as an account information service provider.
+> Live, read-only bank access is planned. It would run through a licensed partner and only with the user's consent. BankRelay does not provide account information services today.
 >
 > **Interested in live access when it is ready?** Join the waitlist at **[https://bankrelay.io](https://bankrelay.io)**.
 
@@ -114,7 +114,7 @@ node test/server.test.mjs
 
 ## Live Bank Access Waitlist
 
-You cannot connect a real bank account today. We plan to offer live, read-only access to EEA & Polish business bank accounts through a licensed partner, and only with the user's consent. No partner agreement is signed yet, and there is no launch date. Join the waitlist if you are interested.
+You cannot connect a real bank account today. We plan to offer live, read-only access to EEA & Polish business bank accounts through a licensed partner, and only with the user's consent. There is no launch date yet. Join the waitlist if you are interested.
 
 👉 **Join the BankRelay waitlist:** [https://bankrelay.io](https://bankrelay.io)
 
