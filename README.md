@@ -14,41 +14,17 @@ Test AI finance workflows (account overview, multi-currency balances, PII-minimi
 
 ---
 
-## Quick Start (1-Click MCP Config)
+## Quick Start
 
-### Claude Desktop
+Requires Git and Node.js `>=18`. No `npm install` needed. The sandbox is not published on npm, so run it from this repository.
 
-Add this to your `claude_desktop_config.json`:
+1. Get the code:
 
-```json
-{
-  "mcpServers": {
-    "bankrelay-sandbox": {
-      "command": "npx",
-      "args": ["-y", "@bankrelay/sandbox-mcp"]
-    }
-  }
-}
+```bash
+git clone https://github.com/bankrelay/bankrelay-mcp-sandbox.git
 ```
 
-### Cursor
-
-Add this to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
-
-```json
-{
-  "mcpServers": {
-    "bankrelay-sandbox": {
-      "command": "npx",
-      "args": ["-y", "@bankrelay/sandbox-mcp"]
-    }
-  }
-}
-```
-
-### Run Locally from Source (Zero Dependencies)
-
-Requires Node.js `>=18`. No `npm install` needed:
+2. Add this to your MCP configuration, with the full path to your copy:
 
 ```json
 {
@@ -60,6 +36,11 @@ Requires Node.js `>=18`. No `npm install` needed:
   }
 }
 ```
+
+Where the configuration goes:
+
+- **Claude Desktop:** `claude_desktop_config.json`
+- **Cursor:** `.cursor/mcp.json` (one project) or `~/.cursor/mcp.json` (all projects)
 
 ---
 

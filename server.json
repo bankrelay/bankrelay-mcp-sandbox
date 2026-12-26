@@ -8,16 +8,5 @@
   "repository": {
     "url": "https://github.com/bankrelay/bankrelay-mcp-sandbox",
     "source": "github"
-  },
-  "packages": [
-    {
-      "registryType": "npm",
-      "identifier": "@bankrelay/sandbox-mcp",
-      "version": "0.1.0",
-      "runtimeHint": "npx",
-      "transport": {
-        "type": "stdio"
-      }
-    }
-  ]
+  }
 }
