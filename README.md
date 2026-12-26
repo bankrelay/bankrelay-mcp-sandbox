@@ -2,15 +2,17 @@
 
 [![BankRelay Sandbox MCP Server on Glama](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox/badges/score.svg)](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)
 
-A clean, zero-dependency, **strictly read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) sandbox server with made-up EEA & Polish business banking data — built by **[BankRelay](https://bankrelay.io)** (listed on [Glama MCP Directory](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)).
+A clean, zero-dependency, **strictly read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io) sandbox server with sample EEA & Polish business banking data — built by **[BankRelay](https://bankrelay.io)** (listed on [Glama MCP Directory](https://glama.ai/mcp/servers/bankrelay/bankrelay-mcp-sandbox)).
 
 Test AI finance workflows (account overview, multi-currency balances, PII-minimized transaction inspection, booked-only proforma/invoice reconciliation, and 30-day cashflow & recurring charge analysis) directly inside **Claude Desktop**, **Cursor**, or any MCP-compatible client using realistic synthetic fixtures for **mBank**, **PKO Bank Polski**, **ING**, **Revolut**, and **Wise** — no API keys or bank credentials required.
 
-> **This is a test version. It works only with made-up data, and no real bank can be connected today.** The bank names only label made-up accounts. They do not mean any partnership with, or approval by, these banks.
+> **Connect your business account to your AI assistant.** BankRelay will match transfers to your invoices and answer questions about your company's money: read-only, with no access to payments.
 >
-> Live, read-only bank access is planned. It would run through a licensed partner and only with the user's consent. BankRelay does not provide account information services today.
+> This sandbox is the free demo and runs on sample data. BankRelay is in early access: bank connections open at launch, through a licensed partner and only with the user's consent. People on the list get access first.
 >
-> **Interested in live access when it is ready?** Join the waitlist at **[https://bankrelay.io](https://bankrelay.io)**.
+> **[Join early access at bankrelay.io](https://bankrelay.io)**
+>
+> Bank names only label sample accounts. They do not mean any partnership with, or approval by, these banks.
 
 ---
 
@@ -60,8 +62,8 @@ Every tool is annotated with `readOnlyHint: true`, `destructiveHint: false`, `id
 
 ## How the Sandbox Handles Data
 
-1. **Strictly Read-Only, Made-Up Data**
-   - The server runs locally and reads only the made-up data in this repository. It has no payment function, cannot make transfers, and cannot change any data.
+1. **Strictly Read-Only, Sample Data**
+   - The server runs locally and reads only the sample data in this repository. It has no payment function, cannot make transfers, and cannot change any data.
    - Finance teams and SMB founders can use it to test how an AI assistant works with cashflow and invoice data, without using a real bank account.
 2. **Optional PII-Minimized Mode (`pii_minimized: true`)**
    - When enabled on `bank_list_transactions`, counterparty names are pseudonymized into deterministic tokens (`COUNTERPARTY_<HASH>`), IBANs are masked to country code + last 4 digits (`PL****1234`), and emails/phone numbers/free-text personal data are stripped from remittance descriptions while preserving invoice references, amounts, currencies, and booking dates.
@@ -73,7 +75,7 @@ Every tool is annotated with `readOnlyHint: true`, `destructiveHint: false`, `id
 
 ## Synthetic Sandbox Fixtures
 
-The sandbox includes deterministic synthetic data across 5 made-up EEA/Polish business accounts. Bank and company names are used only as labels and do not mean any partnership:
+The sandbox includes deterministic synthetic data across 5 sample EEA/Polish business accounts. Bank and company names are used only as labels and do not mean any partnership:
 
 - **mBank** (`acc_mbank_pln`, `PLN`) — Operating account with booked & pending proforma payments, office rent, and accounting retainer
 - **PKO Bank Polski** (`acc_pko_pln`, `PLN`) — VAT & tax reserve account
@@ -93,11 +95,11 @@ node test/server.test.mjs
 
 ---
 
-## Live Bank Access Waitlist
+## Early Access
 
-You cannot connect a real bank account today. We plan to offer live, read-only access to EEA & Polish business bank accounts through a licensed partner, and only with the user's consent. There is no launch date yet. Join the waitlist if you are interested.
+**Can I connect my bank already?** Not yet. We are getting ready to launch read-only access to EEA & Polish business accounts, through a licensed partner and only with the user's consent. Sign up and we will let you know when we launch. You can try the sandbox today.
 
-👉 **Join the BankRelay waitlist:** [https://bankrelay.io](https://bankrelay.io)
+👉 **Join early access:** [https://bankrelay.io](https://bankrelay.io)
 
 ## License
 
